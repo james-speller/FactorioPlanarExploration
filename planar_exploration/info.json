@@ -1,0 +1,9 @@
+{
+  "name": "factorio-planar-exploration",
+  "version": "0.1.0",
+  "title": "Factorio Planar Exploration",
+  "author": "You",
+  "factorio_version": "1.1",
+  "dependencies": ["base >= 1.1.0"],
+  "description": "Adds new surfaces to the game to allow you to explore the magical planes of the cosmos"
+}
